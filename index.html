@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GuitarClarity — Privacy & Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FFF8EC; --ink: #2C2620; --muted: #94897A; --body: #6E665A;
+    --leaf: #5BBF2E; --leaf-dark: #46991F; --gold: #FFC23C; --gold-dark: #E8A310;
+    --line: #F0E7D6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--body);
+    font-family: 'Nunito', sans-serif; font-weight: 700; line-height: 1.6;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 48px 24px 64px; }
+  header { text-align: center; margin-bottom: 40px; }
+  h1 { font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 34px;
+       color: var(--ink); margin: 18px 0 6px; }
+  .tagline { color: var(--muted); margin: 0; }
+  h2 { font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 22px;
+       color: var(--ink); margin: 36px 0 10px; }
+  .card { background: #fff; border: 2px solid var(--line); border-radius: 20px;
+          padding: 20px 24px; box-shadow: 0 4px 0 #EFE7D7; margin-bottom: 8px; }
+  .big { font-size: 18px; color: var(--ink); }
+  a { color: var(--leaf-dark); }
+  .pill { display: inline-block; background: var(--leaf); color: #fff;
+          font-weight: 800; font-size: 13px; letter-spacing: .06em;
+          padding: 6px 14px; border-radius: 999px; box-shadow: 0 3px 0 var(--leaf-dark); }
+  footer { margin-top: 48px; text-align: center; color: var(--muted); font-size: 13px; }
+  ul { padding-left: 22px; } li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <!-- Pip -->
+    <svg width="96" height="108" viewBox="0 0 100 112" xmlns="http://www.w3.org/2000/svg" aria-label="Pip the GuitarClarity mascot">
+      <path d="M50 6C26 6 8 24 8 46c0 28 26 50 42 60 16-10 42-32 42-60C92 24 74 6 50 6Z" fill="#FFC23C" stroke="#E8A310" stroke-width="4"/>
+      <ellipse cx="36" cy="44" rx="9" ry="11" fill="#fff"/><ellipse cx="64" cy="44" rx="9" ry="11" fill="#fff"/>
+      <circle cx="38" cy="46" r="4.6" fill="#2C2620"/><circle cx="66" cy="46" r="4.6" fill="#2C2620"/>
+      <path d="M39 66c5 6 17 6 22 0" stroke="#2C2620" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <circle cx="25" cy="59" r="5" fill="#FF8FA3" opacity=".55"/><circle cx="75" cy="59" r="5" fill="#FF8FA3" opacity=".55"/>
+    </svg>
+    <h1>GuitarClarity</h1>
+    <p class="tagline">Learn every scale on the neck — one bite-sized lesson at a time.</p>
+  </header>
+
+  <div class="card big">
+    <span class="pill">PRIVACY POLICY</span>
+    <p><strong>GuitarClarity collects no data. None.</strong></p>
+    <p>Audio from your microphone is processed on your device, in real time,
+    purely to detect the notes you play. It is <strong>never recorded, never
+    stored, and never transmitted</strong> — it cannot leave your phone because
+    the app makes no network connections.</p>
+    <ul>
+      <li>No accounts, no sign-in, no personal information</li>
+      <li>No analytics, no tracking, no advertising SDKs</li>
+      <li>Your progress (XP, streaks, lesson history) is stored only on your device</li>
+      <li>No data is shared with anyone, because none is collected</li>
+    </ul>
+    <p>If this policy ever changes, the change will be listed here and in the
+    app's App Store release notes before it takes effect.</p>
+  </div>
+
+  <h2>Support</h2>
+  <div class="card">
+    <p>Questions, bug reports, or ideas? Email
+    <a href="mailto:haydn.greaves@outlook.com">haydn.greaves@outlook.com</a>
+    and a human (assisted by an overenthusiastic guitar pick) will get back to you.</p>
+    <p><strong>Tip:</strong> if note detection seems off, check your tuning first —
+    the built-in tuner is in the Practice tab. Detection assumes standard tuning
+    (E&nbsp;A&nbsp;D&nbsp;G&nbsp;B&nbsp;E).</p>
+  </div>
+
+  <footer>
+    Effective 5 July 2026 · © 2026 Haydn Greaves · GuitarClarity for iOS
+  </footer>
+</div>
+</body>
+</html>
